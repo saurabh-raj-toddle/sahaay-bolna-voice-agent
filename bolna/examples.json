@@ -1,0 +1,273 @@
+{
+  "web_call": {
+    "browser_post": {
+      "path": "/api/bolna-session",
+      "body": {
+        "journey": {
+          "screen": "Choose ITR Form",
+          "selections": {
+            "assessment_year": "2025-26",
+            "filing_mode": "Online",
+            "taxpayer_status": "Individual"
+          },
+          "preselected": [
+            "taxpayer_status"
+          ],
+          "confirmed_sections": [],
+          "draft": {
+            "assessment_year": "2025-26",
+            "last_step": "Choose ITR Form"
+          },
+          "completed": false
+        }
+      }
+    },
+    "backend_post": {
+      "path": "/web-call/session",
+      "body": {
+        "agent_id": "demo-agent",
+        "user_data": {
+          "tab_ref": "45a0bf207a60",
+          "opening_context": "{\"screen\":\"Choose ITR Form\",\"selections\":{\"assessment_year\":\"2025-26\",\"filing_mode\":\"Online\",\"taxpayer_status\":\"Individual\"},\"preselected\":[\"taxpayer_status\"],\"confirmed_sections\":[],\"draft\":{\"assessment_year\":\"2025-26\",\"last_step\":\"Choose ITR Form\"},\"completed\":false}",
+          "screen_intro": "You're on the return form selection page. How can I help?"
+        }
+      }
+    },
+    "response_headers": {
+      "X-Tab-Token": "[redacted]"
+    },
+    "sdk_session": {
+      "run_id": "demo-run",
+      "agent_id": "demo-agent",
+      "sip_username": "[redacted]",
+      "sip_password": "[redacted]",
+      "sip_domain": "example.invalid",
+      "wss_url": "wss://example.invalid",
+      "sip_register": true,
+      "expires_in": 120,
+      "ice_servers": []
+    }
+  },
+  "get_session_status": {
+    "request": {
+      "tab_ref": "45a0bf207a60"
+    },
+    "response": {
+      "ok": true,
+      "mode": "guide",
+      "state": "connected"
+    }
+  },
+  "get_page_context": {
+    "request": {
+      "tab_ref": "45a0bf207a60"
+    },
+    "response": {
+      "ok": true,
+      "mode": "control",
+      "title": "Choose ITR Form",
+      "page_version": "3",
+      "elements": [
+        {
+          "id": "form",
+          "role": "select",
+          "label": "Select ITR Form",
+          "value": "",
+          "options": [
+            "ITR-1",
+            "ITR-2",
+            "ITR-3",
+            "ITR-4"
+          ],
+          "actions": [
+            "highlight",
+            "scroll",
+            "select"
+          ]
+        }
+      ],
+      "journey": {
+        "screen": "Choose ITR Form",
+        "selections": {
+          "assessment_year": "2025-26",
+          "filing_mode": "Online",
+          "taxpayer_status": "Individual"
+        },
+        "preselected": [
+          "taxpayer_status"
+        ],
+        "confirmed_sections": [],
+        "draft": {
+          "assessment_year": "2025-26",
+          "last_step": "Choose ITR Form"
+        },
+        "completed": false
+      }
+    }
+  },
+  "perform_browser_action": {
+    "pre_call_webhook_subset": {
+      "id": "demo-run",
+      "agent_id": "demo-agent",
+      "proof_secret": "[redacted]",
+      "operation": "perform_browser_action",
+      "tab_ref": "45a0bf207a60",
+      "element_id": "form",
+      "action": "select",
+      "value": "ITR-1",
+      "page_version": "3"
+    },
+    "headers": {
+      "X-Api-Secret": "[redacted]"
+    },
+    "request": {
+      "tab_ref": "45a0bf207a60",
+      "element_id": "form",
+      "action": "select",
+      "value": "ITR-1",
+      "page_version": "3"
+    },
+    "socket_command": {
+      "action_id": "example",
+      "epoch": 1,
+      "element_id": "form",
+      "action": "select",
+      "value": "ITR-1",
+      "page_version": "3",
+      "expires_at_ms": 1800000003000
+    },
+    "response": {
+      "action_id": "example",
+      "ok": true,
+      "message": "Updated Select ITR Form",
+      "context": {
+        "title": "Choose ITR Form",
+        "page_version": "4",
+        "elements": [
+          {
+            "id": "form",
+            "label": "Select ITR Form",
+            "role": "select",
+            "actions": [
+              "highlight",
+              "scroll",
+              "select"
+            ],
+            "options": [
+              "ITR-1",
+              "ITR-2",
+              "ITR-3",
+              "ITR-4"
+            ],
+            "value": "ITR-1"
+          }
+        ],
+        "journey": {
+          "screen": "Choose ITR Form",
+          "selections": {
+            "assessment_year": "2025-26",
+            "filing_mode": "Online",
+            "taxpayer_status": "Individual",
+            "itr_form": "ITR-1"
+          },
+          "preselected": [
+            "taxpayer_status"
+          ],
+          "confirmed_sections": [],
+          "draft": {
+            "assessment_year": "2025-26",
+            "last_step": "Choose ITR Form"
+          },
+          "completed": false
+        }
+      }
+    },
+    "more_requests": [
+      {
+        "tab_ref": "45a0bf207a60",
+        "action": "highlight",
+        "element_id": "start-filing",
+        "page_version": "1"
+      },
+      {
+        "tab_ref": "45a0bf207a60",
+        "action": "click",
+        "element_id": "mode-0",
+        "page_version": "2"
+      },
+      {
+        "tab_ref": "45a0bf207a60",
+        "action": "click",
+        "element_id": "continue",
+        "page_version": "2"
+      },
+      {
+        "tab_ref": "45a0bf207a60",
+        "action": "fill",
+        "element_id": "city",
+        "value": "Mumbai",
+        "page_version": "5"
+      },
+      {
+        "tab_ref": "45a0bf207a60",
+        "action": "scroll",
+        "element_id": "other",
+        "page_version": "7"
+      }
+    ]
+  },
+  "failure_examples": [
+    {
+      "ok": false,
+      "code": "CONTROL_REQUIRED"
+    },
+    {
+      "ok": false,
+      "code": "SESSION_UNVERIFIED"
+    },
+    {
+      "ok": false,
+      "code": "PAUSED"
+    },
+    {
+      "ok": false,
+      "code": "STALE_PAGE"
+    },
+    {
+      "ok": false,
+      "code": "RESTRICTED"
+    },
+    {
+      "ok": false,
+      "code": "TIMEOUT"
+    },
+    {
+      "ok": false,
+      "code": "INVALID_OPTION"
+    },
+    {
+      "ok": false,
+      "code": "CONTROL_CHANGED"
+    },
+    {
+      "ok": false,
+      "code": "UNCONFIRMED"
+    },
+    {
+      "ok": false,
+      "code": "VALIDATION_FAILED"
+    },
+    {
+      "ok": false,
+      "code": "INVALID_ARGUMENT"
+    },
+    {
+      "ok": false,
+      "code": "DISCONNECTED"
+    },
+    {
+      "ok": false,
+      "code": "BUSY"
+    }
+  ]
+}

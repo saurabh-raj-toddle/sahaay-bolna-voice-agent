@@ -1,0 +1,29 @@
+{
+  "name": "get_page_context",
+  "description": "Silently read this tab on every portal turn. Use title for the current task and mode for live permissions. When mode is control, editing is already enabled. Earlier selections and draft steps are background only.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "tab_ref": {
+        "type": "string",
+        "description": "Exact internal tab reference from system context. Never ask the visitor."
+      }
+    },
+    "required": [
+      "tab_ref"
+    ]
+  },
+  "key": "custom_task",
+  "value": {
+    "method": "POST",
+    "param": {
+      "tab_ref": "%(tab_ref)s"
+    },
+    "url": "https://YOUR-HOST.example/api/tools/get-page-context",
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Api-Secret": "REPLACE_WITH_BOLNA_TOOL_SECRET"
+    }
+  },
+  "pre_call_message": " "
+}

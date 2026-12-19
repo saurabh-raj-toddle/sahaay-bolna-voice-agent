@@ -1,0 +1,29 @@
+{
+  "name": "get_session_status",
+  "description": "Invoke silently with no spoken text. Check whether the browser session is connected, paused or allowed to make changes.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "tab_ref": {
+        "type": "string",
+        "description": "Exact internal tab reference from system context. Never ask the visitor."
+      }
+    },
+    "required": [
+      "tab_ref"
+    ]
+  },
+  "key": "custom_task",
+  "value": {
+    "method": "POST",
+    "param": {
+      "tab_ref": "%(tab_ref)s"
+    },
+    "url": "https://YOUR-HOST.example/api/tools/get-session-status",
+    "headers": {
+      "Content-Type": "application/json",
+      "X-Api-Secret": "REPLACE_WITH_BOLNA_TOOL_SECRET"
+    }
+  },
+  "pre_call_message": " "
+}

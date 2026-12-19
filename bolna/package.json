@@ -1,0 +1,9 @@
+{
+  "name": "sahaay-bolna-setup",
+  "private": true,
+  "scripts": {"test:voice": "node test-voice.mjs"},
+  "devDependencies": {
+    "@bolna/web-call": "3.2.0",
+    "playwright-core": "1.66.1"
+  }
+}
